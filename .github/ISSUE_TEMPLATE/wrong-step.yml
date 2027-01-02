@@ -1,0 +1,39 @@
+name: A step is wrong
+description: A button moved, a step fails, or the agent did something it should not
+title: "Wrong step: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Leave out customer names, phone numbers, store names and links with an ID in them, also in screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Which version of the playbook?
+      description: It is at the top of PLAYBOOK.md.
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Which AI agent?
+      placeholder: Claude side panel, Claude Code, Codex, Gemini CLI
+  - type: textarea
+    id: says
+    attributes:
+      label: What does the playbook say?
+    validations:
+      required: true
+  - type: textarea
+    id: saw
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Private details
+      options:
+        - label: I took out every customer, store and phone number.
+          required: true

@@ -1,0 +1,29 @@
+name: A new lesson
+description: Something you learned that helps with any CRM
+title: "New lesson: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Leave out customer names, phone numbers, store names and links with an ID in them, also in screenshots.
+  - type: textarea
+    id: map
+    attributes:
+      label: The lesson
+      description: What happened and what prevents it. Leave the CRM maker's name out.
+    validations:
+      required: true
+  - type: textarea
+    id: tested
+    attributes:
+      label: How far did you test it?
+      placeholder: Read one record, sent nothing.
+    validations:
+      required: true
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Private details
+      options:
+        - label: I took out every customer, store and phone number.
+          required: true

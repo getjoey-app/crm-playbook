@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A question about JOEY
+    url: https://getjoey.app/help
+    about: Accounts, billing and the JOEY app. This repo is only the playbook.
+  - name: Something that could reach the wrong person
+    url: https://github.com/getjoey-app/crm-playbook/blob/main/SECURITY.md
+    about: Please write to us instead of posting it here.
